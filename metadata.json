@@ -1,0 +1,5 @@
+{
+  "name": "GreenOps Carbon Dashboard",
+  "description": "A serverless Carbon-Aware Cloud Dashboard that tracks estimated emissions and schedules heavy workloads based on grid intensity forecasts using Gemini.",
+  "requestFramePermissions": []
+}
